@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atomic Unicorns</title>
+<meta name="description" content="Atomic Unicorns is a small independent studio making games and apps for iPhone and Android.">
+<style>
+  :root {
+    --bg: #FBFBFA;
+    --surface: #FFFFFF;
+    --text: #111111;
+    --muted: #5F5E5A;
+    --border: #EAEAEA;
+    --link: #1F6C9F;
+    --tag-bg: #FBF3DB;
+    --tag-text: #7A5200;
+    --live-bg: #EDF3EC;
+    --live-text: #2E5A32;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161616;
+      --surface: #1E1E1E;
+      --text: #F2F1EE;
+      --muted: #B4B2AC;
+      --border: #333333;
+      --link: #8CC8F2;
+      --tag-bg: #3A3016;
+      --tag-text: #F2D58A;
+      --live-bg: #1F3322;
+      --live-text: #A9D8AE;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 72px 16px 48px; }
+  h1 {
+    font-family: ui-serif, "New York", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    font-size: clamp(40px, 9vw, 64px);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin: 0 0 16px;
+  }
+  .lede { font-size: 20px; color: var(--muted); margin: 0 0 56px; max-width: 34em; }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 0 0 16px;
+  }
+  .apps { list-style: none; margin: 0 0 56px; padding: 0; display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .apps { grid-template-columns: 1fr 1fr; } }
+  .app {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .app h3 { margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+  .app p { margin: 0; color: var(--muted); font-size: 15px; }
+  .tag {
+    align-self: flex-start;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 2px 10px;
+    border-radius: 9999px;
+    background: var(--live-bg);
+    color: var(--live-text);
+  }
+  .tag.soon { background: var(--tag-bg); color: var(--tag-text); }
+  .app a.store {
+    margin-top: 8px;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    align-self: flex-start;
+    color: var(--link);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .app a.store:hover, .app a.store:focus-visible { text-decoration: underline; }
+  .info { border-top: 1px solid var(--border); padding-top: 24px; margin-bottom: 40px; }
+  .info p { margin: 0 0 12px; }
+  .info a { color: var(--link); }
+  .info ul { margin: 0; padding: 0; list-style: none; }
+  .info li { border-bottom: 1px solid var(--border); }
+  .info li a { display: flex; align-items: center; min-height: 44px; text-decoration: none; }
+  .info li a:hover, .info li a:focus-visible { text-decoration: underline; }
+  footer { color: var(--muted); font-size: 14px; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Atomic Unicorns</h1>
+  <p class="lede">A small independent studio making games and apps for iPhone and Android.</p>
+
+  <h2>Our apps</h2>
+  <ul class="apps">
+    <li class="app">
+      <span class="tag">On the App Store</span>
+      <h3>Sniper Wire</h3>
+      <p>A story-driven sniper game for iPhone and iPad.</p>
+      <a class="store" href="https://apps.apple.com/us/app/sniper-wire/id6823995054">View on the App Store</a>
+    </li>
+    <li class="app">
+      <span class="tag">On the App Store</span>
+      <h3>Taro Pop</h3>
+      <p>A boba cat puzzle game.</p>
+      <a class="store" href="https://apps.apple.com/us/app/taro-pop-boba-cat-puzzle/id6788635754">View on the App Store</a>
+    </li>
+    <li class="app">
+      <span class="tag">On the App Store</span>
+      <h3>PLONK</h3>
+      <p>A one-tap block stacker with a new daily tower.</p>
+      <a class="store" href="https://apps.apple.com/us/app/plonk-the-game/id6797355049">View on the App Store</a>
+    </li>
+    <li class="app">
+      <span class="tag">On the App Store</span>
+      <h3>Speakeasy</h3>
+      <p>Reads anything aloud.</p>
+      <a class="store" href="https://apps.apple.com/us/app/speakeasy-read-anything-aloud/id6781146195">View on the App Store</a>
+    </li>
+    <li class="app">
+      <span class="tag soon">Coming soon</span>
+      <h3>Lunadoku</h3>
+      <p>A daily 9&times;9 sudoku you can feel.</p>
+    </li>
+  </ul>
+
+  <section class="info" aria-labelledby="help">
+    <h2 id="help">Support and privacy</h2>
+    <p>Questions or problems with one of our apps? Open a support request and we will reply there.</p>
+    <ul>
+      <li><a href="https://github.com/jandy2000/nexus-app-pages/issues/new">Open a support request</a></li>
+      <li><a href="https://jandy2000.github.io/nexus-app-pages/">Privacy and support pages for our apps</a></li>
+      <li><a href="https://jandy2000.github.io/nexus-app-pages/sniper-wire/privacy.html">Sniper Wire privacy policy</a></li>
+      <li><a href="https://jandy2000.github.io/nexus-app-pages/lunadoku/privacy.html">Lunadoku privacy policy</a></li>
+    </ul>
+  </section>
+
+  <footer>&copy; 2026 Atomic Unicorns</footer>
+</main>
+</body>
+</html>
