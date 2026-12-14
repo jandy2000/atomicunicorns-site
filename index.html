@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atomic Unicorns</title>
-<meta name="description" content="Atomic Unicorns is a small independent studio making games and apps for iPhone and Android.">
+<meta name="description" content="Atomic Unicorns is a small independent studio making games and apps for iPhone.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://atomicunicorns.com/">
+<meta property="og:title" content="Atomic Unicorns">
+<meta property="og:description" content="A small independent studio making games for iPhone: Sniper Wire, Taro Pop, PLONK and Lunadoku.">
+<meta property="og:image" content="https://atomicunicorns.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
     --bg: #FBFBFA;
@@ -84,8 +95,7 @@
     background: var(--live-bg);
     color: var(--live-text);
   }
-  .tag.soon { background: var(--tag-bg); color: var(--tag-text); }
-  .app a.store {
+    .app a.store {
     margin-top: 8px;
     display: inline-flex;
     align-items: center;
@@ -95,7 +105,8 @@
     font-weight: 600;
     text-decoration: none;
   }
-  .app a.store:hover, .app a.store:focus-visible { text-decoration: underline; }
+  .app a.store img { display: block; height: 40px; width: auto; }
+  .app a.store:hover img { opacity: 0.85; }
   .info { border-top: 1px solid var(--border); padding-top: 24px; margin-bottom: 40px; }
   .info p { margin: 0 0 12px; }
   .info a { color: var(--link); }
@@ -110,7 +121,7 @@
 <body>
 <main>
   <h1>Atomic Unicorns</h1>
-  <p class="lede">A small independent studio making games and apps for iPhone and Android.</p>
+  <p class="lede">A small independent studio making games and apps for iPhone.</p>
 
   <h2>Our apps</h2>
   <ul class="apps">
@@ -118,30 +129,25 @@
       <span class="tag">On the App Store</span>
       <h3>Sniper Wire</h3>
       <p>A story-driven sniper game for iPhone and iPad.</p>
-      <a class="store" href="https://apps.apple.com/us/app/sniper-wire/id6823995054">View on the App Store</a>
+      <a class="store" href="https://apps.apple.com/us/app/sniper-wire/id6823995054" aria-label="Download Sniper Wire on the App Store"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
     </li>
     <li class="app">
       <span class="tag">On the App Store</span>
       <h3>Taro Pop</h3>
       <p>A boba cat puzzle game.</p>
-      <a class="store" href="https://apps.apple.com/us/app/taro-pop-boba-cat-puzzle/id6788635754">View on the App Store</a>
+      <a class="store" href="https://apps.apple.com/us/app/taro-pop-boba-cat-puzzle/id6788635754" aria-label="Download Taro Pop on the App Store"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
     </li>
     <li class="app">
       <span class="tag">On the App Store</span>
       <h3>PLONK</h3>
       <p>A one-tap block stacker with a new daily tower.</p>
-      <a class="store" href="https://apps.apple.com/us/app/plonk-the-game/id6797355049">View on the App Store</a>
+      <a class="store" href="https://apps.apple.com/us/app/plonk-the-game/id6797355049" aria-label="Download PLONK on the App Store"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
     </li>
     <li class="app">
       <span class="tag">On the App Store</span>
-      <h3>Speakeasy</h3>
-      <p>Reads anything aloud.</p>
-      <a class="store" href="https://apps.apple.com/us/app/speakeasy-read-anything-aloud/id6781146195">View on the App Store</a>
-    </li>
-    <li class="app">
-      <span class="tag soon">Coming soon</span>
       <h3>Lunadoku</h3>
       <p>A daily 9&times;9 sudoku you can feel.</p>
+      <a class="store" href="https://apps.apple.com/us/app/lunadoku/id6826519390" aria-label="Download Lunadoku on the App Store"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
     </li>
   </ul>
 
@@ -155,7 +161,6 @@
       <li><a href="https://jandy2000.github.io/nexus-app-pages/lunadoku/privacy.html">Lunadoku privacy policy</a></li>
       <li><a href="https://taropop.gg/privacy.html">Taro Pop privacy policy</a></li>
       <li><a href="https://plonkthegame.com/privacy.html">PLONK privacy policy</a></li>
-      <li><a href="https://jandy2000.github.io/speakeasy-app/PrivacyPolicy.html">Speakeasy privacy policy</a></li>
     </ul>
   </section>
 
